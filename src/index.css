@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #17212b;
+    background-color: #f6f3ee;
+    font-family: 'Manrope', sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at top left, rgba(244, 119, 56, 0.10), transparent 24%),
+      radial-gradient(circle at top right, rgba(15, 23, 42, 0.06), transparent 22%),
+      linear-gradient(180deg, #f8f5f0 0%, #f4f0e8 100%);
+    color: #17212b;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgba(239, 85, 33, 0.18);
+  }
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-[28px] border border-stone-200 bg-white shadow-[0_10px_35px_rgba(15,23,42,0.06)] backdrop-blur;
+  }
+
+  .section-heading {
+    @apply text-lg font-semibold tracking-tight text-slate-950;
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-500;
+  }
+
+  .stat-kicker {
+    @apply text-xs font-medium uppercase tracking-[0.14em] text-slate-500;
+  }
+
+  .soft-panel {
+    @apply rounded-[24px] border border-stone-200 bg-stone-50;
+  }
+}
